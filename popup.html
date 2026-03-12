@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Custom Cursor</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <main class="wrap">
+      <h1>Custom Cursor</h1>
+
+      <section class="panel">
+        <h2>Cursor Setting</h2>
+        <div class="row">
+          <input id="fileInput" type="file" accept="image/*" hidden />
+          <button id="uploadBtn" class="btn btn-success">Image Upload</button>
+          <button class="btn btn-primary emoji" data-emoji="👆">👆 Pointer</button>
+          <button class="btn btn-primary emoji" data-emoji="✨">✨ Sparkle</button>
+          <button class="btn btn-primary emoji" data-emoji="🎯">🎯 Target</button>
+          <button class="btn btn-primary emoji" data-emoji="🔥">🔥 Fireworks</button>
+          <button id="resetBtn" class="btn btn-danger">Reset</button>
+        </div>
+        <p id="status" class="status">Status: Default cursor</p>
+      </section>
+
+      <section class="info">
+        <p class="info-title">How to use</p>
+        <ul>
+          <li>Upload an image or click an emoji to change the cursor.</li>
+          <li>Images are resized to 32x32px automatically.</li>
+          <li>Reset returns to the default cursor.</li>
+        </ul>
+      </section>
+    </main>
+
+    <script src="popup.js"></script>
+  </body>
+</html>

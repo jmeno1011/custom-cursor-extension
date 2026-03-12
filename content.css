@@ -1,0 +1,22 @@
+.cc-custom-cursor-active,
+.cc-custom-cursor-active * {
+  cursor: none !important;
+}
+
+.cc-custom-cursor {
+  position: fixed;
+  left: 0;
+  top: 0;
+  width: 32px;
+  height: 32px;
+  pointer-events: none;
+  z-index: 2147483647;
+  transform: translate(-50%, -50%) scale(1);
+  transition: transform 0.35s cubic-bezier(0.34, 1.56, 0.64, 1);
+  will-change: transform;
+}
+
+.cc-custom-cursor img {
+  width: 32px;
+  height: 32px;
+}
